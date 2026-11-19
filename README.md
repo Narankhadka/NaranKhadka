@@ -1,5 +1,5 @@
 <h1 align="center">Naran Khadka</h1>
-<h3 align="center">Python Django Developer | AI/ML Enthusiast | Nepal</h3>
+<h3 align="center">Python Developer | AI/ML Enthusiast | Nepal</h3>
 
 <p align="center">
   <a href="https://twitter.com/narankhadka17" target="blank">
