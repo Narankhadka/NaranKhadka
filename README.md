@@ -1,67 +1,31 @@
-<h1 align="center">Naran Khadka</h1>
-<h3 align="center">Python Developer | AI/ML Enthusiast | Nepal</h3>
+![Naran Khadka — Backend developer from Nepal](https://capsule-render.vercel.app/api?type=rect&color=0:102B2A,100:0C4B33&height=170&section=header&text=NARAN%20KHADKA&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=BACKEND%20DEVELOPER%20%7C%20NEPAL&descSize=16&descAlignY=68)
 
-<p align="center">
-  <a href="https://twitter.com/narankhadka17" target="blank">
-    <img src="https://img.shields.io/twitter/follow/narankhadka17?logo=twitter&style=for-the-badge" alt="twitter" />
-  </a>
-  <a href="https://www.narankhadka.com.np/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=google-chrome" />
-  </a>
-</p>
+**Practical backends for real-world workflows.** From quick-commerce to farmer-to-buyer marketplaces.
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-0C4B33?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.narankhadka.com.np/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/naran-khadka-0b331b217) [![Email](https://img.shields.io/badge/Email-0C4B33?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naran.khadka.dev@gmail.com) [![X](https://img.shields.io/badge/X-1B2522?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/narankhadka17)
 
-### About Me
+I build REST APIs and web applications with Python and Django. I also enjoy exploring AI/ML and data-driven applications.
 
-- Python Django Developer focused on building scalable web applications and APIs  
-- Exploring **AI/ML, Data Science, and Intelligent Systems**  
-- Strong interest in backend architecture, machine learning, and real-world problem solving  
-- Portfolio: https://www.narankhadka.com.np/  
-- Email: khadkan855@gmail.com  
+## 01 / Selected builds
 
----
+| Project | The work |
+| :--- | :--- |
+| **[QuickCart Backend](https://github.com/Narankhadka/quickcart-backend)** | A quick-commerce API with accounts, catalog, carts and warehouse inventory. PostgreSQL constraints, pytest and GitHub Actions support the project. |
+| **[Kisaan Bazar](https://github.com/Narankhadka/kisaan-bazar)** | A farmer-to-buyer marketplace for Nepal, pairing Django REST and React with wholesale price data, role-based access and a bilingual UX. |
+| **[E-Commerce Backend](https://github.com/Narankhadka/ecommerce-springboot-project)** | A Spring Boot and MySQL backend with REST APIs for users, products, carts and orders. |
 
-### Connect With Me
+## 02 / Toolkit
 
-<p align="left">
-<a href="https://twitter.com/narankhadka17" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" height="30" width="40" />
-</a>
-<a href="https://linkedin.com/in/naran-khadka" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-</a>
-</p>
+![Python](https://img.shields.io/badge/Python-1B4332?style=for-the-badge&logo=python&logoColor=FFD43B) ![Django](https://img.shields.io/badge/Django-1B4332?style=for-the-badge&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/Django%20REST-1B4332?style=for-the-badge) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1B4332?style=for-the-badge&logo=postgresql&logoColor=white)
 
----
+**Backend** · Python, Django, Django REST Framework, REST APIs, Spring Boot
 
-### Technical Skills
+**Data** · PostgreSQL, MySQL, SQLite, Redis
 
-#### Backend & AI
-- Python  
-- Django  
-- REST API Development  
-- Machine Learning (Basics)  
-- Data Analysis  
+**Testing & tools** · pytest, Git, GitHub Actions, Postman, Playwright
 
-#### Frontend
-- React  
-- JavaScript  
-- HTML5  
-- CSS3  
+**Frontend** · React, Vite, Tailwind CSS
 
-#### Database
-- MySQL  
-- PostgreSQL  
+## 03 / Beyond the code
 
-#### Tools & Technologies
-- Git  
-- AWS  
-- Docker (Learning)  
-- Postman  
-
----
-
-### Career Objective
-
-To grow as a Python Developer specializing in Django, AI/ML, and building intelligent, scalable, and impactful applications.
+My background includes BCA study at VS International College, Tribhuvan University, a frontend developer internship at Ambience Infosys, and data annotation and validation work at Simjung.
