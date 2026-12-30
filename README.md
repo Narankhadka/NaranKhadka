@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Narankhadka&style=for-the-badge&color=0C4B33&label=⚡+LIVE+VISITORS" alt="Total profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Narankhadka&style=for-the-badge&color=0C4B33&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 ## 01 / About Me
